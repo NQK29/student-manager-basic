@@ -1,0 +1,14 @@
+# Maven build
+/target/
+
+# Eclipse files
+.classpath
+.project
+.settings/
+
+# OS files
+.DS_Store
+Thumbs.db
+
+# DB file (tùy chọn)
+student.db
