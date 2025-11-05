@@ -52,9 +52,13 @@ public class Student {
 	@Override
 	public String toString() {
 		// TODO Auto-generated method stub
-		return String.format("#%s | %-12s | %-24s | %-6 | gpa=%s",
-				id == null ? "-" : id.toString(),
-				name, email, className, gpa == null ? "null" : String.format("%.2f", gpa));
+		String idStr = (id == null) ? "-" : String.valueOf(id);
+		String nameStr = (name == null) ? "" : name;
+		String emailStr = (email == null) ? "" : email;
+		String classStr = (className == null) ? "" : className;
+		String gpaStr = (gpa == null) ? "null" : String.format(java.util.Locale.ROOT, "%.2f", gpa);
+		
+		return String.format(java.util.Locale.ROOT, "#%s | %-20s | %-24s | %-8s | gpa=%s", idStr, nameStr, emailStr, classStr, gpaStr);
 	}
 	
 	
